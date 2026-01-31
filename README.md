@@ -30,3 +30,19 @@
 
 4. **Мониторинг**  
    Метрики (Prometheus, Grafana) и логи (Loki, ELK) — чтобы понимать, что происходит в проде.
+
+---
+
+## Путь обучения (по разделам)
+
+Материалы для самостоятельной подготовки по темам, часто встречающимся на собеседованиях (на основе [devops-interview](https://github.com/Swfuse/devops-interview)).
+
+| Раздел | Описание |
+|--------|----------|
+| [Linux](linux.md) | Загрузка ОС, systemd, процессы, память, файловые системы, LVM, RAID |
+| [Docker](docker.md) | Образы, слои, изоляция (namespaces, cgroups), сети, Dockerfile |
+| [Kubernetes](kubernetes.md) | Pod, Deployment, Service, Ingress, пробы, Helm |
+| [Сети](networking.md) | TCP/UDP, DNS, NAT, HTTP/TLS, SSH |
+| [Инфраструктура как код (IaC)](iac.md) | Ansible, Terraform — конфигурация и провижининг |
+| [Базы данных](databases.md) | Индексы, репликация, ACID, WAL, резервное копирование |
+| [CI/CD](ci-cd.md) | Непрерывная интеграция и доставка, пайплайны |
